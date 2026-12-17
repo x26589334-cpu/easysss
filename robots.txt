@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://easysss.co.kr/sitemap.xml
 Sitemap: https://easysss.co.kr/sitemap-schools.xml
+#DaumWebMasterTool:22ed6f07f96678a33dc2dee64712ede194d84cab815af2434fc8874c0974de37:NL+/hHI9BCi+CkEzk7qTug==
